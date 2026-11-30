@@ -2,14 +2,14 @@
 title: "Call for Applications: INFN Brussels Office"
 description: ""
 slug: "2026-11-30-call-applications-infn-brussels"
-date: 2026-11-30 14:05:05+0100
+date: 2026-11-30 00:00:05+0100
 categories:
     - "Announcements"
 tags:
     - "INFN"
     - "Italiano"
 weight: 10
-draft: true
+
 ---
 
 ## English
