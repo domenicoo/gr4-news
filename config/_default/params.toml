@@ -2,24 +2,20 @@
 mainSections = ["post"]
 # Output page's full content in RSS.
 rssFullContent = true
-favicon = "/favicon.png"
+favicon = "img/favicon.png"
 
 [footer]
 #since = 2020
 #customText = ""
 
 [dateFormat]
-published = "02 Jan 2006"
-lastUpdated = "02 Jan 2006"
+published = ":date_full"
+lastUpdated = ":date_full"
 
 [sidebar]
 #emoji = "🍥"
 #subtitle = "GR4 Torino news"
-
-[sidebar.avatar]
-enabled = true
-local = true
-src = "img/logo.png"
+avatar = "img/logo.png"
 
 [article]
 headingAnchor = false
@@ -59,16 +55,11 @@ type = "toc"
 site = ""
 card = "summary_large_image"
 
-[defaultImage.opengraph]
-enabled = false
-local = false
-src = ""
-
 [colorScheme]
 toggle = true
 default = "auto"
 
-[imageProcessing.cover]
+[imageProcessing.thumbnail]
 enabled = true
 
 [imageProcessing.content]
